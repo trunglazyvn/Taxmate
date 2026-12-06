@@ -27,8 +27,14 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# 5. Database local & Logs
+# 5. Database local, Docker volumes & Logs
 *.sqlite3
 *.db
 *.log
 logs/
+docker/dynamodb/
+dynamodb_data/
+
+# 6. File build khi deploy AWS (SAM / Serverless)
+.aws-sam/
+.serverless/
