@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+mangum
+boto3
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
